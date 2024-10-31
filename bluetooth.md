@@ -1,0 +1,1 @@
+https://github.com/engn33r/awesome-bluetooth-security
